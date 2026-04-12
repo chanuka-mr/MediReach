@@ -18,8 +18,8 @@
     "perf:baseline": "node check-performance.js --baseline",
     "perf:compare": "node check-performance.js --compare",
     "perf:monitor": "node check-performance.js --monitor",
-    "start": "nodemon app.js",
-    "dev": "node app.js"
+    "start": "node init && nodemon app.js",
+    "dev": "node init && node app.js"
   },
   "author": "",
   "license": "ISC",
